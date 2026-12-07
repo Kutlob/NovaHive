@@ -1,7 +1,7 @@
 # LERUARUA — Producer Concept & Battle Plan
 
 > A complete plan for an independent producer/DJ project that competes for attention with the
-> top trending DJs and the year's biggest artists. It also feeds the NovaHive digital product store.
+> top trending DJs and the year's biggest artists. It also feeds the Leruarua digital product store.
 
 ---
 
@@ -11,7 +11,7 @@
 
 1. **The artist:** a producer/DJ with one signature sound, releasing tracks fast and playing them live.
 2. **The store:** the sounds behind those records (sample packs, presets, stems, MIDI, project files),
-   sold on the NovaHive store.
+   sold on the Leruarua store.
 
 **The flywheel:**
 ```
@@ -141,7 +141,7 @@ Getting into big DJs' sets is how an unknown producer competes with them.
 
 ---
 
-## 8. NovaHive Store — Product Line
+## 8. Leruarua Store — Product Line
 
 Sell the sound behind the records. Every product is tied to a released track.
 
@@ -168,7 +168,7 @@ not allowed. Use only original recordings or properly licensed sources in packs.
 
 ## 9. Brand Identity
 
-- **Name:** LERUARUA (artist) / NovaHive (store)
+- **Name:** LERUARUA (artist) / Leruarua (store)
 - **Concept:** a hive of sound: many cells (releases), one queen (the signature sound), and a
   swarm (the community).
 - **Visual:** black, honey-gold (#F5B700) and electric violet (#7A3CFF); hexagon grid motifs.
