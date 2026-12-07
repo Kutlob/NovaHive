@@ -1,4 +1,4 @@
-# NOVAHIVE — Producer Concept & Battle Plan
+# LERUARUA — Producer Concept & Battle Plan
 
 > A complete plan for an independent producer/DJ project that competes for attention with the
 > top trending DJs and the year's biggest artists. It also feeds the NovaHive digital product store.
@@ -7,7 +7,7 @@
 
 ## 1. The Core Idea
 
-**NOVAHIVE** is two things that power each other:
+**LERUARUA** is two things that power each other:
 
 1. **The artist:** a producer/DJ with one signature sound, releasing tracks fast and playing them live.
 2. **The store:** the sounds behind those records (sample packs, presets, stems, MIDI, project files),
@@ -21,7 +21,7 @@ More money and time for releases ← Sales of the kit used on that track
 ```
 
 Every song is both a record and an advert for a product. That's the advantage over big DJs: they
-sell tickets, while NovaHive sells tickets, streams *and* the toolkit.
+sell tickets, while LERUARUA sells tickets, streams *and* the toolkit.
 
 ---
 
@@ -29,15 +29,15 @@ sell tickets, while NovaHive sells tickets, streams *and* the toolkit.
 
 You won't outspend major-label DJs. You can beat them on **speed, identity and closeness to fans**.
 
-| They have | NovaHive answers with |
+| They have | LERUARUA answers with |
 |---|---|
 | Big budgets & PR teams | Weekly releases plus daily short-form content: volume and consistency |
 | Generic "festival" sound | One recognisable **signature sound** (below) |
 | Distance from fans | Open production: show the process, sell the sounds, run remix contests |
 | Slow label schedules | Release a trend-reactive edit within 72 hours of a moment going viral |
-| Rely on other people's tracks in sets | Sets built mostly from NovaHive originals and edits, so every set promotes the catalogue |
+| Rely on other people's tracks in sets | Sets built mostly from LERUARUA originals and edits, so every set promotes the catalogue |
 
-**Rule:** don't copy a trend; *hybridise* it. Take what's charting and push it through the NovaHive
+**Rule:** don't copy a trend; *hybridise* it. Take what's charting and push it through the LERUARUA
 sound so it's familiar enough to get played and different enough to be remembered.
 
 ---
@@ -64,7 +64,7 @@ A hybrid built from the main dance-music currents of the last few years:
 **Sonic trademarks (every track uses at least two):**
 1. **"The Buzz":** a detuned, gated saw lead with a fast hexagonal 6-step arpeggio (the brand's melodic tag).
 2. **"Six-step":** a 6-note rhythmic motif across the 4/4 grid (3-against-4 feel).
-3. **Hive vocal:** a pitched, formant-shifted vocal chop that says "Nova" (the audio logo, 1–2 seconds).
+3. **Hive vocal:** a pitched, formant-shifted vocal chop that says "Leruarua" (the audio logo, 1–2 seconds).
 4. **Honey drop:** filter closes, 1 beat of silence, then the drop hits with the full low end.
 
 ---
@@ -103,7 +103,7 @@ One **cell** (release) every week for a year, grouped into **"combs"** (EPs/albu
 | Every 6 months | Collab single with a bigger artist (see the collab ladder) |
 
 **72-hour Trend Response:** when a sound, meme or vocal goes viral:
-- Day 1: make the edit in NovaHive style and post a 20-second teaser.
+- Day 1: make the edit in LERUARUA style and post a 20-second teaser.
 - Day 2: test it in a live stream or DJ set and gauge reactions.
 - Day 3: release it officially if the rights allow, or keep it as a "set exclusive" and push
   it on socials.
@@ -132,7 +132,7 @@ Getting into big DJs' sets is how an unknown producer competes with them.
 ## 7. The Live Show — "THE HIVE"
 
 - **Stage:** a hexagonal DJ booth with honeycomb LED panels reacting to the kick and "Buzz" lead.
-- **Set structure (60 min):** 70% NovaHive originals/edits, 30% trending records reworked live.
+- **Set structure (60 min):** 70% LERUARUA originals/edits, 30% trending records reworked live.
 - **Moment:** "Queen Drop", a signature unreleased track saved for the peak. Fans have to come to a
   show to hear it.
 - **Fan capture:** a QR code on the screen opens the store's free "Hive Starter Kit" in exchange
@@ -147,7 +147,7 @@ Sell the sound behind the records. Every product is tied to a released track.
 
 | Product | Contents | Price (USD) |
 |---|---|---|
-| **Hive Starter Kit** (lead magnet) | 50 one-shots, 10 loops, "Nova" vocal tag | Free (email) |
+| **Hive Starter Kit** (lead magnet) | 50 one-shots, 10 loops, "Leruarua" vocal tag | Free (email) |
 | **Comb Sample Pack** | 300+ samples, loops, MIDI from that EP | $19–29 |
 | **Buzz Presets** | 64 presets for Serum / Vital (lead, bass, pads) | $24 |
 | **Track Stems + Project File** | Full project for one released track (learn by dissection) | $15 each |
@@ -168,7 +168,7 @@ not allowed. Use only original recordings or properly licensed sources in packs.
 
 ## 9. Brand Identity
 
-- **Name:** NOVAHIVE (artist) / NovaHive (store)
+- **Name:** LERUARUA (artist) / NovaHive (store)
 - **Concept:** a hive of sound: many cells (releases), one queen (the signature sound), and a
   swarm (the community).
 - **Visual:** black, honey-gold (#F5B700) and electric violet (#7A3CFF); hexagon grid motifs.
@@ -222,7 +222,7 @@ Every post asks for one thing: listen, follow, or download the free kit.
 | Metric | 90-day target | 12-month target |
 |---|---|---|
 | Monthly listeners (main streaming platform) | 10k | 250k |
-| DJs who have played a NovaHive track | 15 | 150 (incl. 5+ headline DJs) |
+| DJs who have played a LERUARUA track | 15 | 150 (incl. 5+ headline DJs) |
 | Email list | 2,000 | 25,000 |
 | Store revenue / month | $500 | $10,000 |
 | Members (The Hive) | 50 | 1,000 |
@@ -241,4 +241,4 @@ two predict growth best.
 4. Clear every sample and vocal before an official release. Bootlegs stay in DJ sets.
 5. Give before asking: free kits, tips and stems build the swarm.
 6. Study the charts weekly: reference the top 10 in your genre for loudness, arrangement and hook
-   timing, then make it more *NovaHive*, not more like them.
+   timing, then make it more *LERUARUA*, not more like them.
