@@ -1,2 +1,2 @@
-# NovaHive
-NovaHive is a digital product online store.
+# Leruarua
+Leruarua is a digital product online store.
