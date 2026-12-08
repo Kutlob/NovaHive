@@ -30,5 +30,5 @@ node render.js         # needs Playwright + Chromium; writes the PDF and thumbna
 
 1. Do the build for real and record it; replace every `[FILL]` in the script with your own numbers.
 2. Test each prompt in the kit yourself and cut or fix any that don't work.
-3. List the kit (email-gated, free) on the Leruarua store and put the link in the description.
+3. The kit is listed on Gumroad at https://pusoetsile.gumroad.com/l/xfchjo (draft): upload the PDF under Content, add a cover, then publish.
 4. Swap the thumbnail placeholder for a real photo.

@@ -105,7 +105,7 @@ Income is built in layers; none depends on going viral.
 
 | Product | Contents | Price |
 |---|---|---|
-| **AI Side Hustle Starter Kit** (lead magnet) | 40 prompts + weekend launch plan (see `lead-magnet/`) | Free for an email |
+| **AI Side Hustle Starter Kit** (lead magnet) | 40 prompts + weekend launch plan (see `lead-magnet/`); https://pusoetsile.gumroad.com/l/xfchjo | Free for an email |
 | **Niche Prompt Packs** | 100+ prompts for one business type (Etsy, freelancing, local business) | $9–19 |
 | **Template Vault** | Canva/Notion templates from every build-along | $19–29 |
 | **"First Sale" Mini-Course** | 6 modules: idea → product → listing → traffic → first sale | $49–79 |

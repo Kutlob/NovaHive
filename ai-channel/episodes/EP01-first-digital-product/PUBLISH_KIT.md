@@ -31,7 +31,7 @@ placeholder circle with a real photo of the host (surprised/curious expression, 
 I built a digital product with AI in one weekend, designed it, listed it, and I show you
 the real numbers at the end. Every prompt I used is in the free kit below.
 
-🧰 FREE AI Side Hustle Starter Kit (40 prompts + weekend plan): [LINK]
+🧰 FREE AI Side Hustle Starter Kit (40 prompts + weekend plan): https://pusoetsile.gumroad.com/l/xfchjo
 
 This channel doesn't promise income. I build things on camera and show the receipts:
 time, cost and what it actually made. Your results will be different.
@@ -50,10 +50,10 @@ time, cost and what it actually made. Your results will be different.
 🛠️ TOOLS USED
 • AI assistant (Claude or ChatGPT, free tier works)
 • Canva (free)
-• [Store platform]
+• Gumroad
 • Google Docs
 
-📌 NEXT: I tested 5 viral AI side hustles → [LINK]
+📌 NEXT: I tested 5 viral AI side hustles → [WEEK 2 VIDEO LINK]
 
 #AISideHustle #DigitalProducts #MakeMoneyWithAI
 ---
@@ -78,7 +78,7 @@ passive income ai honest, ai prompts to make money, weekend side hustle, show th
 ## Pinned Comment
 
 ```
-📌 The free kit with every prompt from this video: [LINK]
+📌 The free kit with every prompt from this video: https://pusoetsile.gumroad.com/l/xfchjo
 
 Question for you: what's ONE problem people always ask you to help with?
 Reply below and I'll pick 3 to turn into product ideas in a future video.
@@ -92,7 +92,7 @@ Reply below and I'll pick 3 to turn into product ideas in a future video.
 New video is up: I built and listed a digital product with AI in one weekend, and showed
 the receipt at the end. 🧾
 
-The product is the free kit everyone's been asking for (all my prompts). Link in the video.
+The product is the free kit everyone's been asking for (all my prompts). Grab it free: https://pusoetsile.gumroad.com/l/xfchjo
 
 Poll: what should I build next weekend?
 ○ A Notion template
@@ -113,10 +113,10 @@ Hey,
 New video: I made a digital product with AI in one weekend, start to finish, and at the
 end I show the real numbers (time, cost, results so far).
 
-Watch it here: [LINK]
+Watch it here: [EP01 VIDEO LINK]
 
 The product I built is the Starter Kit you already have, so if you haven't opened it yet,
-the video is a walkthrough of how to use it.
+the video is a walkthrough of how to use it. (Lost it? Get it again here: https://pusoetsile.gumroad.com/l/xfchjo)
 
 Your homework this week: run Prompt #1 with your own job and hobbies. Reply and tell me
 your favourite idea from the list. I read every reply.
@@ -134,3 +134,4 @@ your favourite idea from the list. I read every reply.
 - **Paid promotion:** tick only if sponsored
 - **Captions:** upload a corrected SRT
 - **End screen:** Wk 2 video + subscribe; **Cards:** free kit at 1:45 and 10:30
+- **Channel links (About page + bio):** "Free AI Side Hustle Starter Kit" → https://pusoetsile.gumroad.com/l/xfchjo

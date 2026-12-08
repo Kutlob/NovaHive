@@ -12,7 +12,7 @@ Vertical 9:16, 30–50 s, burned-in captions, first frame must make sense with t
 | 2–8 s | Screen: blank listing page | "Your product listing. Don't describe the product…" |
 | 8–20 s | Screen: Prompt #17 typed, sped up | "…describe their life *after* using it. Here's the prompt." |
 | 20–32 s | Result scrolls; highlight "Who it's NOT for" | "And this weird line, 'who it's not for', makes everything else more believable." |
-| 32–40 s | Face | "Full prompt plus 39 more in the free kit. Link in my bio." |
+| 32–40 s | Face | "Full prompt plus 39 more in the free kit. Link in my bio." (bio/related link: https://pusoetsile.gumroad.com/l/xfchjo) |
 
 **On-screen hook text:** `THE LISTING PROMPT THAT SELLS`
 

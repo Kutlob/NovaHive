@@ -6,7 +6,7 @@
 | Target length | 11–12 min (~1,750 spoken words) |
 | Tools on screen | An AI chat assistant (Claude or ChatGPT, free tier works), Canva (free), Gumroad or the Leruarua store, Google Docs |
 | Product built | **AI Side Hustle Starter Kit**: 40 prompts + weekend plan (see `../../lead-magnet/`) |
-| CTA | Free kit (link in description / pinned comment) |
+| CTA | Free kit: https://pusoetsile.gumroad.com/l/xfchjo (in description, pinned comment, cards and channel links) |
 | Next video end-screen | Wk 2: "I Tested 5 Viral AI Side Hustles…" |
 
 **Legend:** `[A-ROLL]` host on camera · `[SCREEN]` screen recording · `[B-ROLL]` cutaway ·
