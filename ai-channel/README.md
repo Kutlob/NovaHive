@@ -1,0 +1,34 @@
+# NovaHive: AI Side-Income YouTube Channel
+
+> **AI side income. Real numbers.** A YouTube channel that teaches people to make money with
+> AI tools by building real things on camera and ending every video with **The Receipt**:
+> time, cost and what it actually earned.
+
+## What's here
+
+| File | What it is |
+|---|---|
+| [`01_CHANNEL_BLUEPRINT.md`](01_CHANNEL_BLUEPRINT.md) | Positioning, audience, pillars, formats, monetisation ladder, compliance, brand, weekly workflow, kit, 90-day plan, KPIs |
+| [`02_CONTENT_CALENDAR.md`](02_CONTENT_CALENDAR.md) | First 12 weeks of episodes, Shorts bank, community posts, search targets |
+| [`episodes/EP01-first-digital-product/SCRIPT.md`](episodes/EP01-first-digital-product/SCRIPT.md) | Full timed script for Episode 1 with A-roll / screen / B-roll / SFX cues |
+| [`episodes/EP01-first-digital-product/SHORTS.md`](episodes/EP01-first-digital-product/SHORTS.md) | 3 Shorts cut from Episode 1, shot by shot |
+| [`episodes/EP01-first-digital-product/PUBLISH_KIT.md`](episodes/EP01-first-digital-product/PUBLISH_KIT.md) | Titles, thumbnail variants, description + chapters, tags, pinned comment, community post, email, upload settings |
+| [`episodes/EP01-first-digital-product/thumbnail.png`](episodes/EP01-first-digital-product/thumbnail.png) | Thumbnail draft (1280×720); drop in the host photo |
+| [`lead-magnet/AI_Side_Hustle_Starter_Kit.pdf`](lead-magnet/AI_Side_Hustle_Starter_Kit.pdf) | The free product built in Episode 1: 40 prompts + weekend launch plan (8-page PDF) |
+| [`lead-magnet/STARTER_KIT.md`](lead-magnet/STARTER_KIT.md) | Same kit as Markdown (for Notion / Google Docs) |
+| [`templates/EPISODE_TEMPLATE.md`](templates/EPISODE_TEMPLATE.md) | Blank template for every future episode |
+
+## Rebuilding the kit and thumbnail
+
+```bash
+cd ai-channel/lead-magnet
+python3 build_kit.py   # edit prompts in this file, then regenerate
+node render.js         # needs Playwright + Chromium; writes the PDF and thumbnail.png
+```
+
+## Before Episode 1 goes live
+
+1. Do the build for real and record it; replace every `[FILL]` in the script with your own numbers.
+2. Test each prompt in the kit yourself and cut or fix any that don't work.
+3. List the kit (email-gated, free) on the Leruarua store and put the link in the description.
+4. Swap the thumbnail placeholder for a real photo.
