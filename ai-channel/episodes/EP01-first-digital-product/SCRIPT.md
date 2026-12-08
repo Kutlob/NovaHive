@@ -35,7 +35,7 @@
 > If you've ever thought "I should be making money with AI, but I don't know where to start,"
 > this is the start. Let's build it.
 
-`[SFX — logo sting]` `[TEXT: NOVAHIVE — AI side income. Real numbers.]`
+`[SFX — logo sting]` `[TEXT: SHOW THE RECEIPT — AI side income. Real numbers.]`
 
 ---
 

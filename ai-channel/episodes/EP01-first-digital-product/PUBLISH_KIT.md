@@ -70,7 +70,7 @@ or affiliate links in this video."]
 ```
 ai side hustle, make money with ai, digital products, how to sell digital products,
 chatgpt side hustle, ai for beginners, canva digital product, sell on gumroad,
-passive income ai honest, ai prompts to make money, weekend side hustle, novahive
+passive income ai honest, ai prompts to make money, weekend side hustle, show the receipt
 ```
 
 ---
@@ -121,7 +121,7 @@ the video is a walkthrough of how to use it.
 Your homework this week: run Prompt #1 with your own job and hobbies. Reply and tell me
 your favourite idea from the list. I read every reply.
 
-— NovaHive
+— Show The Receipt
 ```
 
 ---

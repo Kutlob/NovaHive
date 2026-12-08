@@ -12,7 +12,7 @@ TITLE = "AI Side Hustle Starter Kit"
 SUBTITLE = "40 prompts + a one-weekend launch plan"
 
 INTRO = (
-    "This kit holds every prompt from the NovaHive video \"I Made and Listed a Digital Product "
+    "This kit holds every prompt from the Show The Receipt video \"I Made and Listed a Digital Product "
     "With AI in One Weekend\". Replace anything in [square brackets] with your own details. "
     "Prompts work in any capable AI chat assistant. Always check the output: AI is a fast "
     "first-draft machine, not a source of facts."
@@ -215,7 +215,7 @@ def numbered():
 
 
 def build_md():
-    out = [f"# {TITLE}", f"*{SUBTITLE}* · by NovaHive", "", INTRO, ""]
+    out = [f"# {TITLE}", f"*{SUBTITLE}* · by Show The Receipt", "", INTRO, ""]
     out += ["## The One-Weekend Launch Plan", "", "| When | What |", "|---|---|"]
     out += [f"| {w} | {t} |" for w, t in WEEKEND_PLAN]
     out += ["", "## 6 Rules", ""] + [f"{i}. {r}" for i, r in enumerate(RULES, 1)] + [""]
@@ -223,7 +223,7 @@ def build_md():
         out += [f"## {title}", ""]
         for n, name, body in items:
             out += [f"### #{n} · {name}", "", "```", body, "```", ""]
-    out += ["---", "© NovaHive · Sold/distributed via the Leruarua store. "
+    out += ["---", "© Show The Receipt · Sold/distributed via the Leruarua store. "
             "Personal and commercial use of the prompts' outputs is fine; "
             "please don't resell or redistribute this kit itself."]
     return "\n".join(out) + "\n"
@@ -266,7 +266,7 @@ HEX_SVG = """<svg class="hex" viewBox="0 0 200 200" xmlns="http://www.w3.org/200
 def build_html():
     h = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>{escape(TITLE)}</title>"
          f"<style>{CSS}</style></head><body>"]
-    h.append("<section class='cover'><div class='brand'>NOVAHIVE</div>"
+    h.append("<section class='cover'><div class='brand'>SHOW THE RECEIPT</div>"
              "<h1>AI Side Hustle<br><span>Starter Kit</span></h1>"
              f"<p class='sub'>{escape(SUBTITLE)}</p>{HEX_SVG}"
              "<div class='foot'>AI side income. Real numbers. · Leruarua store</div></section>")
@@ -281,7 +281,7 @@ def build_html():
         for n, name, body in items:
             h.append(f"<div class='prompt'><h3><span class='n'>#{n}</span>{escape(name)}</h3>"
                      f"<pre>{escape(body)}</pre></div>")
-    h.append("<p class='legal'>© NovaHive. Distributed via the Leruarua store. You may use the outputs of "
+    h.append("<p class='legal'>© Show The Receipt. Distributed via the Leruarua store. You may use the outputs of "
              "these prompts for personal and commercial work; please don't resell or redistribute this kit. "
              "Nothing here is a promise of income: results depend on your product, effort and market.</p>")
     h.append("</body></html>")

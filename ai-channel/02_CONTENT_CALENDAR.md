@@ -1,4 +1,4 @@
-# NOVAHIVE — First 12 Weeks Content Calendar
+# SHOW THE RECEIPT — First 12 Weeks Content Calendar
 
 Long-form publishes **Tuesday 15:00 local time**. Shorts go out Thu/Sat/Mon, cut from that
 week's long-form video. Every episode feeds an asset into the Leruarua store.

@@ -1,4 +1,4 @@
-# NOVAHIVE — YouTube Channel Blueprint
+# SHOW THE RECEIPT — YouTube Channel Blueprint
 
 > **AI side income. Real numbers.**
 > A YouTube channel that teaches ordinary people to earn money with AI tools by building
@@ -11,9 +11,9 @@
 
 The "make money with AI" niche is crowded with hype: rented Lambos, "$10k/month passive",
 screenshots nobody can check. Viewers are tired of it, and the comments say so. That distrust
-is the gap NovaHive fills.
+is the gap Show The Receipt fills.
 
-| Typical AI-money channel | NovaHive |
+| Typical AI-money channel | Show The Receipt |
 |---|---|
 | "Make $10,000/month with ChatGPT!" | "I spent 6 hours and $12. Here's exactly what it made." |
 | Shows the idea, never the result | Every video ends with a **Receipt**: costs, hours, revenue, effective hourly rate |
@@ -80,7 +80,7 @@ earns search traffic and affiliate income; pillar 5 builds community.
 | Live Q&A / Teardown | 45–60 min | Monthly | Community, memberships, Super Chat |
 | Community post | — | 2 per week | Polls choose the next experiment |
 
-**Long-form structure (the NovaHive formula):**
+**Long-form structure (the Show The Receipt formula):**
 1. **Hook (0:00–0:30):** the promise plus a glimpse of the Receipt ("By the end, you'll see what this made").
 2. **Stakes (0:30–1:30):** who this is for, what it costs, what can go wrong.
 3. **The Build (1:30–9:00):** step-by-step on screen, 3–6 steps, each with a "copy this prompt" moment.
@@ -109,7 +109,7 @@ Income is built in layers; none depends on going viral.
 | **Niche Prompt Packs** | 100+ prompts for one business type (Etsy, freelancing, local business) | $9–19 |
 | **Template Vault** | Canva/Notion templates from every build-along | $19–29 |
 | **"First Sale" Mini-Course** | 6 modules: idea → product → listing → traffic → first sale | $49–79 |
-| **NovaHive Lab** membership | Every new template, monthly live teardown, experiment spreadsheets | $7/month |
+| **Receipt Lab** membership | Every new template, monthly live teardown, experiment spreadsheets | $7/month |
 
 **Rule:** every video creates an asset that becomes, or feeds, a product. The build *is* the
 product.
@@ -137,9 +137,9 @@ product.
 
 ## 7. Brand Identity
 
-- **Name:** NovaHive
+- **Name:** Show The Receipt (YouTube handle: @ShowTheReceipt)
 - **Tagline:** "AI side income. Real numbers." Alt: "Build it. Show the receipt."
-- **Community name:** *The Hive*
+- **Community name:** *The Receipt Crew*
 - **Colours:** near-black `#0E0E12`, honey gold `#F5B700`, electric violet `#7A3CFF`, receipt
   white `#F7F4EC` (shared with the Leruarua family of brands).
 - **Fonts:** heavy condensed sans for thumbnails (e.g. Anton / Bebas Neue), monospace for the
@@ -220,7 +220,7 @@ views, and comments asking "how do I…?" (each one is a future video).
 
 ---
 
-## 12. Rules of NovaHive
+## 12. Rules of Show The Receipt
 
 1. Every video builds something real on screen.
 2. Every video ends with a Receipt. Real numbers only.

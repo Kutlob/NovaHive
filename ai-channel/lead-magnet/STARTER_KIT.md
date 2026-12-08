@@ -1,7 +1,7 @@
 # AI Side Hustle Starter Kit
-*40 prompts + a one-weekend launch plan* · by NovaHive
+*40 prompts + a one-weekend launch plan* · by Show The Receipt
 
-This kit holds every prompt from the NovaHive video "I Made and Listed a Digital Product With AI in One Weekend". Replace anything in [square brackets] with your own details. Prompts work in any capable AI chat assistant. Always check the output: AI is a fast first-draft machine, not a source of facts.
+This kit holds every prompt from the Show The Receipt video "I Made and Listed a Digital Product With AI in One Weekend". Replace anything in [square brackets] with your own details. Prompts work in any capable AI chat assistant. Always check the output: AI is a fast first-draft machine, not a source of facts.
 
 ## The One-Weekend Launch Plan
 
@@ -307,4 +307,4 @@ How could I offer '[product]' as a done-for-you or done-with-you service for [bu
 ```
 
 ---
-© NovaHive · Sold/distributed via the Leruarua store. Personal and commercial use of the prompts' outputs is fine; please don't resell or redistribute this kit itself.
+© Show The Receipt · Sold/distributed via the Leruarua store. Personal and commercial use of the prompts' outputs is fine; please don't resell or redistribute this kit itself.

@@ -1,4 +1,4 @@
-# NovaHive: AI Side-Income YouTube Channel
+# Show The Receipt: AI Side-Income YouTube Channel
 
 > **AI side income. Real numbers.** A YouTube channel that teaches people to make money with
 > AI tools by building real things on camera and ending every video with **The Receipt**:
