@@ -6,7 +6,7 @@
 | Target length | 12–13 min (~1,900 spoken words) |
 | Test rules | 5 hustles · 1 day each · max **3 hours** and **$20** per hustle · results tracked for 14 days after |
 | Graded with | **The Hustle Scorecard** (free, in `scorecard/`) |
-| CTA | Free Hustle Scorecard ([SCORECARD LINK]) + Starter Kit (https://pusoetsile.gumroad.com/l/xfchjo), both in the description |
+| CTA | Free Hustle Scorecard (https://pusoetsile.gumroad.com/l/vyzyez) + Starter Kit (https://pusoetsile.gumroad.com/l/xfchjo), both in the description |
 | End-screen video | EP01: "I Made and Listed a Digital Product With AI in One Weekend" |
 
 **Legend:** `[A-ROLL]` host on camera · `[SCREEN]` screen recording · `[B-ROLL]` cutaway ·

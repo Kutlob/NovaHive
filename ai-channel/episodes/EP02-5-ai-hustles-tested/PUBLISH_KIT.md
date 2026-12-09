@@ -34,7 +34,7 @@ Before publishing, update the stamps on the thumbnail to match the real grades (
 I tested 5 viral "AI side hustles": one day, 3 hours and $20 each, then counted every cent
 for 14 days. Each one gets a grade: Legit, Overhyped or Trap.
 
-🧾 FREE Hustle Scorecard (grade any side hustle yourself): [SCORECARD LINK]
+🧾 FREE Hustle Scorecard (grade any side hustle yourself): https://pusoetsile.gumroad.com/l/vyzyez
 🧰 FREE AI Side Hustle Starter Kit (40 prompts): https://pusoetsile.gumroad.com/l/xfchjo
 
 This channel doesn't promise income. I test things on camera and show the receipts. Your
@@ -77,7 +77,7 @@ side hustle review, honest side hustle, show the receipt
 ## Pinned Comment
 
 ```
-🧾 Free Hustle Scorecard: [SCORECARD LINK]
+🧾 Free Hustle Scorecard: https://pusoetsile.gumroad.com/l/vyzyez
 
 Which viral AI hustle should I grade next? Drop it below. The most-liked one gets tested
 in a future video.
@@ -118,7 +118,7 @@ Watch it here: [EP02 VIDEO LINK]
 The short version: [FILL: one honest sentence about the best and worst].
 
 I also made the scorecard I used free, so you can grade any "make money with AI" claim
-before you waste a month on it: [SCORECARD LINK]
+before you waste a month on it: https://pusoetsile.gumroad.com/l/vyzyez
 
 Reply and tell me which hustle you want tested next.
 
@@ -140,8 +140,6 @@ Reply and tell me which hustle you want tested next.
 
 ## Hosting the Scorecard
 
-The Scorecard (`scorecard/Hustle_Scorecard.pdf`) can be:
-- added as a bonus file to the existing Starter Kit product on Gumroad (one link, one email list), or
-- its own free Gumroad product (a second lead magnet with its own link).
-
-Replace every `[SCORECARD LINK]` above once it's hosted.
+Listed on Gumroad as **The Hustle Scorecard (FREE)**: https://pusoetsile.gumroad.com/l/vyzyez
+(draft until `scorecard/Hustle_Scorecard.pdf` and `Hustle_Scorecard.csv` are uploaded under Content and it's published).
+Covers: `../../gumroad-covers/`.

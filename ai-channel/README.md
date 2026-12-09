@@ -18,6 +18,7 @@
 | [`episodes/EP02-5-ai-hustles-tested/SHORTS.md`](episodes/EP02-5-ai-hustles-tested/SHORTS.md) · [`PUBLISH_KIT.md`](episodes/EP02-5-ai-hustles-tested/PUBLISH_KIT.md) · [`thumbnail.png`](episodes/EP02-5-ai-hustles-tested/thumbnail.png) | Episode 2 Shorts, publish kit and thumbnail draft |
 | [`episodes/EP02-5-ai-hustles-tested/scorecard/`](episodes/EP02-5-ai-hustles-tested/scorecard/) | The Hustle Scorecard: 2-page PDF + spreadsheet (CSV with formulas) given away in Episode 2 |
 | [`lead-magnet/AI_Side_Hustle_Starter_Kit.pdf`](lead-magnet/AI_Side_Hustle_Starter_Kit.pdf) | The free product built in Episode 1: 40 prompts + weekend launch plan (8-page PDF) |
+| [`gumroad-covers/`](gumroad-covers/README.md) | Gumroad cover images and square thumbnails for both free products |
 | [`lead-magnet/STARTER_KIT.md`](lead-magnet/STARTER_KIT.md) | Same kit as Markdown (for Notion / Google Docs) |
 | [`templates/EPISODE_TEMPLATE.md`](templates/EPISODE_TEMPLATE.md) | Blank template for every future episode |
 
