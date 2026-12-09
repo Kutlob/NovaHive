@@ -17,6 +17,8 @@
 | [`episodes/EP02-5-ai-hustles-tested/SCRIPT.md`](episodes/EP02-5-ai-hustles-tested/SCRIPT.md) | Episode 2 script: 5 viral AI hustles tested and graded, with prediction vs result for each |
 | [`episodes/EP02-5-ai-hustles-tested/SHORTS.md`](episodes/EP02-5-ai-hustles-tested/SHORTS.md) · [`PUBLISH_KIT.md`](episodes/EP02-5-ai-hustles-tested/PUBLISH_KIT.md) · [`thumbnail.png`](episodes/EP02-5-ai-hustles-tested/thumbnail.png) | Episode 2 Shorts, publish kit and thumbnail draft |
 | [`episodes/EP02-5-ai-hustles-tested/scorecard/`](episodes/EP02-5-ai-hustles-tested/scorecard/) | The Hustle Scorecard: 2-page PDF + spreadsheet (CSV with formulas) given away in Episode 2 |
+| [`episodes/EP01-first-digital-product/AVATAR_CLIPS.md`](episodes/EP01-first-digital-product/AVATAR_CLIPS.md) · [`EP02 …/AVATAR_CLIPS.md`](episodes/EP02-5-ai-hustles-tested/AVATAR_CLIPS.md) | Both episodes split into 30-second AI-presenter clips |
+| Canva | EP01 explainer deck: https://canva.link/cd24e3z8ob7mv8x · EP01 avatar intro: https://www.canva.com/V/VAHdN3w-urk |
 | [`lead-magnet/AI_Side_Hustle_Starter_Kit.pdf`](lead-magnet/AI_Side_Hustle_Starter_Kit.pdf) | The free product built in Episode 1: 40 prompts + weekend launch plan (8-page PDF) |
 | [`gumroad-covers/`](gumroad-covers/README.md) | Gumroad cover images and square thumbnails for both free products |
 | [`lead-magnet/STARTER_KIT.md`](lead-magnet/STARTER_KIT.md) | Same kit as Markdown (for Notion / Google Docs) |
