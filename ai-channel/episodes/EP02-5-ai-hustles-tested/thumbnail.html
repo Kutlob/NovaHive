@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>EP02 thumbnail</title>
+<style>
+html,body{margin:0;width:1280px;height:720px;overflow:hidden}
+body{background:#0E0E12;font-family:'DejaVu Sans',Arial,sans-serif;position:relative}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 80% 35%,rgba(122,60,255,.5),transparent 55%),radial-gradient(circle at 0% 100%,rgba(245,183,0,.22),transparent 45%)}
+.headline{position:absolute;left:52px;top:46px;color:#F7F4EC;font-weight:900;font-size:112px;line-height:.92;letter-spacing:-3px;text-transform:uppercase}
+.headline .gold{color:#F5B700}
+.face{position:absolute;right:60px;top:40px;width:360px;height:360px;border-radius:50%;border:8px dashed #F5B700;color:#F5B700;display:flex;align-items:center;justify-content:center;text-align:center;font-size:28px;font-weight:700;background:rgba(255,255,255,.04)}
+.cards{position:absolute;left:52px;bottom:42px;display:flex;gap:16px}
+.card{width:208px;height:200px;background:#F7F4EC;border-radius:12px;position:relative;box-shadow:0 14px 30px rgba(0,0,0,.55);padding:16px;box-sizing:border-box;font-weight:900;font-size:24px;line-height:1.05;color:#0E0E12}
+.card:nth-child(odd){transform:rotate(-3deg)}.card:nth-child(even){transform:rotate(3deg)}
+.grade{position:absolute;left:12px;right:12px;bottom:18px;text-align:center;font-size:30px;font-weight:900;border:5px solid;border-radius:8px;padding:4px 0;transform:rotate(-8deg);letter-spacing:1px}
+.legit{color:#2e9b4f;border-color:#2e9b4f}.over{color:#d99a00;border-color:#d99a00}.trap{color:#d23c3c;border-color:#d23c3c}.unk{color:#7A3CFF;border-color:#7A3CFF}
+</style></head>
+<body>
+<div class="glow"></div>
+<div class="headline">5 AI Hustles<br><span class="gold">Tested</span></div>
+<div class="face">HOST PHOTO<br>(skeptical face)</div>
+<!-- Set each grade class (legit / over / trap) and label to the REAL result before publishing. -->
+<div class="cards">
+  <div class="card">AI<br>T-Shirts<div class="grade unk">?</div></div>
+  <div class="card">Selling<br>Prompts<div class="grade unk">?</div></div>
+  <div class="card">Wallpaper<br>Packs<div class="grade unk">?</div></div>
+  <div class="card">Freelance<br>Writing<div class="grade unk">?</div></div>
+  <div class="card">Podcast<br>Clipping<div class="grade unk">?</div></div>
+</div>
+</body></html>

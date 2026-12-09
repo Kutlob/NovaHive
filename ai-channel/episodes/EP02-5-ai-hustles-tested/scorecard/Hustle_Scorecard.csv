@@ -1,0 +1,6 @@
+Hustle,The claim,Startup cost (1-5),Time to first $ (1-5),Earnings per hour (1-5),Skill moat (1-5),Platform risk (1-5),Total (/25),Grade,Hours spent,Money spent ($),Revenue ($),Effective $/hour,Prediction,Notes
+AI print-on-demand T-shirts,"Passive income forever",,,,,,=SUM(C2:G2),"=IF(H2>=20,""LEGIT"",IF(H2>=12,""OVERHYPED"",""TRAP""))",,,,"=IF(J2>0,(L2-K2)/J2,"""")",,
+Selling prompts,"$5 per prompt",,,,,,=SUM(C3:G3),"=IF(H3>=20,""LEGIT"",IF(H3>=12,""OVERHYPED"",""TRAP""))",,,,"=IF(J3>0,(L3-K3)/J3,"""")",,
+AI wallpaper packs,"AI art sells like crazy",,,,,,=SUM(C4:G4),"=IF(H4>=20,""LEGIT"",IF(H4>=12,""OVERHYPED"",""TRAP""))",,,,"=IF(J4>0,(L4-K4)/J4,"""")",,
+AI-assisted freelance writing,"Do gigs in minutes",,,,,,=SUM(C5:G5),"=IF(H5>=20,""LEGIT"",IF(H5>=12,""OVERHYPED"",""TRAP""))",,,,"=IF(J5>0,(L5-K5)/J5,"""")",,
+AI podcast-clipping service,"$500/month per client",,,,,,=SUM(C6:G6),"=IF(H6>=20,""LEGIT"",IF(H6>=12,""OVERHYPED"",""TRAP""))",,,,"=IF(J6>0,(L6-K6)/J6,"""")",,
